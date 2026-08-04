@@ -13,8 +13,8 @@ export default function AdminPage() {
   const t = useTranslations("admin_page");
   const { user }:any = useAuth()
 
-  // Simple admin check - in real app, this would be more sophisticated
-  const isAdmin = user?.email === "admin@gmail.com"
+  // Admin check — backend `is_admin` bayrog'iga tayanadi (email hardcode emas)
+  const isAdmin = user?.is_admin === true
 
   if (!user) {
     return (
