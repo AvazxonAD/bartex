@@ -14,7 +14,7 @@ import {
 } from "../lib/auth";
 import { useEffect } from "react";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL;
+const API_URL = "https://api.raqamli-manaviyat.uz/api";
 
 interface AuthStore extends AuthState {
   token: string | null;

@@ -6,21 +6,21 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function removeApiBaseUrl(url: string): string {
-  return url?.replace("http://raqamli-manaviyat.uz/api/users/file/", "") || "";
+  return url?.replace("https://api.raqamli-manaviyat.uz/api/users/file/", "") || "";
 }
 
 export function addApiBaseUrl(path: string): string {
   if (!path) return "";
   const cleanPath = path.startsWith("/") ? path.slice(1) : path;
-  return `http://raqamli-manaviyat.uz/api/${cleanPath}`;
+  return `https://api.raqamli-manaviyat.uz/api/${cleanPath}`;
 }
 
 export function removeApiBaseUrll(url: string): string {
-  return url?.replace("http://raqamli-manaviyat.uz/api/users/file/", "") || "";
+  return url?.replace("https://api.raqamli-manaviyat.uz/api/users/file/", "") || "";
 }
 
 export function removeBookUrl(url: string): string {
-  return url?.replace("https://raqamli-manaviyat.uz/api/book/file/", "") || "";
+  return url?.replace("https://api.raqamli-manaviyat.uz/api/book/file/", "") || "";
 }
 
 export function removeUndefined(url: string): string {

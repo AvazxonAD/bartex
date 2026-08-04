@@ -1,1 +1,1 @@
-export const BASE_URL = "https://raqamli-manaviyat.uz/api"
+export const BASE_URL = "https://api.raqamli-manaviyat.uz/api"
